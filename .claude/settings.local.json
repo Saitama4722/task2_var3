@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Qt/6.11.1/**)",
+      "Read(//c/Qt/Tools/**)"
+    ]
+  }
+}
